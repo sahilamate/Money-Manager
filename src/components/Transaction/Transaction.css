@@ -1,0 +1,134 @@
+.transaction{
+    display: grid;
+    gap: 40px;
+    grid-template-columns: 1fr 1.24fr;
+    margin-top: 30px;
+    margin-bottom: 50px;
+}
+
+.trasaction-left{
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+    padding: 12%;
+    border: 1px solid gray;
+    border-radius: 10px;
+}
+
+.money-spend{
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.trasaction-left .money-spend h1{
+    font-size: 24px;
+    color: rgb(104, 104, 104);
+    font-weight: 500;
+}
+
+.trasaction-left .money-spend label{
+    font-size: 14px;
+    color: rgb(83, 83, 83);
+    margin-top: 3px;
+}
+.trasaction-left .money-spend input{
+    width: 100%;
+    padding: 10px;
+    border: 1px solid gray;
+    outline: none;
+    border-radius: 5px;
+    font-size: 14px;
+}
+
+.trasaction-left .money-spend select{
+    padding: 10px;
+    outline: none;
+    border: 1px solid gray;
+    font-size: 14px;
+    border-radius: 5px;
+    color: gray;
+}
+
+
+.trasaction-left .money-spend option{
+    padding: 10px;
+    color: gray;
+    border: 1px solid gray;
+    
+}
+
+.trasaction-left .money-spend button{
+    background-color: blue;
+    border-radius: 10px;
+    color: #fff;
+    font-size: 14px;
+    padding: 10px 22px;
+    align-self: flex-start;
+    cursor: pointer;
+    margin-top: 10px;
+}
+
+.transaction-right{
+    padding: 12% 8%;
+    border: 1px solid gray;
+    border-radius: 10px;
+}
+
+.transaction-right h1{
+    font-size: 24px;
+    color: rgb(104, 104, 104);
+    font-weight: 500;
+}
+
+.money-details-title{
+    margin-top: 10px;
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr 50px;
+    font-weight: 500;
+    color: gray;
+    border: 1px solid #cbd5e1;
+    padding: 7px 18px;
+    font-size: 14px;
+}
+
+.transaction-right ul li{
+    list-style: none;
+    font-size: 14px;
+    color: rgb(151, 151, 151);
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr 50px;
+    padding: 7px 18px;
+    border: 1px solid #cbd5e1;
+    border-top: none;
+}
+
+.transaction-right ul li button{
+    justify-self: center;
+    align-self: center;
+    cursor: pointer;
+}
+.transaction-right ul li img{
+    width: 14px;    
+}
+
+.transaction-right ul{
+    height: 254px;
+    overflow-y: scroll;
+}
+
+.transaction-right ul::-webkit-scrollbar{
+    display: none;
+}
+
+@media (max-width: 750px){
+    .transaction{
+        grid-template-columns: 1fr;
+    }
+    .trasaction-left{
+        padding: 12% 7%;
+    }
+    .transaction-right{
+    padding: 12% 7%;
+    }
+}

@@ -1,0 +1,66 @@
+.money-detail{
+    display: grid;
+    grid-template-columns: auto auto auto;
+    gap: 40px;
+}
+.money-card{
+    border-radius: 10px;
+    margin-top: 20px;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    padding: 20px 0px;
+    box-sizing: border-box;
+}
+
+.money-card img{
+    width: 64px;
+}
+
+.card-money-details h5{
+    font-size: 16px;
+    text-align: center;
+    color: rgb(70, 70, 70);
+    font-weight: 400;
+}
+
+.card-money-details p{
+    font-size: 24px;
+    font-weight: 500;
+    color: gray;
+}
+
+.money-card.balance{
+    border: 1px solid rgb(120, 201, 0);
+    background-color: rgba(204, 255, 128, 0.37);
+}
+.money-card.income{
+    border: 1px solid rgb(44, 195, 255);
+    background-color: rgba(157, 227, 255, 0.356);
+}
+
+.money-card.expenses{
+    border: 1px solid rgb(255, 79, 255);
+    background-color: rgba(255, 154, 255, 0.381) ;
+}
+
+@media (max-width: 800px){
+    .money-card img{
+        width: 48px;
+    }
+
+    .money-card .card-money-details h5{
+        font-size: 14px;
+    }
+    .money-card .card-money-details p{
+        font-size: 20px;
+    }
+}
+
+@media (max-width: 600px){
+    .money-detail{
+    
+        grid-template-columns: auto auto;
+        row-gap: 20px;
+    }
+}
